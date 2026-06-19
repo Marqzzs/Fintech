@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Login - Finance</title>
+		<link rel="stylesheet" href="./css/styles.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body class="bg-white text-[#171D19] font-[Inter] lg:overflow-hidden">
+		<main class="min-h-screen w-full lg:grid lg:grid-cols-2">
+			<!-- Lado esquerdo: formulário -->
+			<section class="flex items-center justify-center px-8 py-12">
+				<div class="w-full max-w-md">
+					<!-- Logo -->
+					<div class="flex items-center gap-2 mb-10">
+						<div
+							class="w-8 h-8 rounded-full border-2 bg-[#171D19] flex items-center justify-center"
+						>
+							<div class="w-3 h-3 rounded-full bg-white"></div>
+						</div>
+						<span class="font-semibold text-base">Finance</span>
+					</div>
+
+					<!-- Título -->
+					<div class="mb-8">
+						<h1 class="text-3xl font-bold sm:text-4xl">
+							Bem-Vindo de Volta!
+						</h1>
+						<p class="mt-2 text-sm text-gray-500">
+							Insira os dados de login abaixo
+						</p>
+					</div>
+
+					<!-- Formulário -->
+					<form class="space-y-5">
+						<!-- Email -->
+						<div>
+							<label
+								for="email"
+								class="mb-1 block text-sm font-medium"
+							>
+								Email
+							</label>
+							<input
+								id="email"
+								type="email"
+								placeholder="Digite seu e-mail"
+								class="w-full rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm outline-none transition placeholder:text-gray-400 focus:border-green-600 focus:ring-2 focus:ring-green-600/20"
+							/>
+						</div>
+
+						<!-- Senha -->
+						<div>
+							<label
+								for="password"
+								class="mb-1 block text-sm font-medium"
+							>
+								Senha
+							</label>
+							<div class="relative">
+								<input
+									id="password"
+									type="password"
+									placeholder="Digite sua senha"
+									class="w-full rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm outline-none transition placeholder:text-gray-400 focus:border-green-600 focus:ring-2 focus:ring-green-600/20"
+								/>
+								<button
+									type="button"
+									class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
+								>
+									👁
+								</button>
+							</div>
+						</div>
+
+						<!-- Esqueceu a senha -->
+						<div class="flex justify-end text-sm">
+							<a
+								href="#"
+								class="text-gray-500 hover:text-green-700"
+							>
+								Esqueceu a senha?
+							</a>
+						</div>
+
+						<!-- Botão Entrar -->
+						<button
+							type="submit"
+							class="w-full rounded-lg bg-green-700 px-4 py-3 text-sm font-semibold text-white transition hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-green-600 focus:ring-offset-2"
+						>
+							Entrar
+						</button>
+
+						<!-- Divisor -->
+						<div
+							class="flex items-center gap-3 text-sm text-gray-400"
+						>
+							<hr class="flex-1 border-gray-200" />
+							<span>ou continue</span>
+							<hr class="flex-1 border-gray-200" />
+						</div>
+
+						<!-- Botão Google -->
+						<button
+							type="button"
+							class="w-full rounded-lg border border-gray-200 px-4 py-3 text-sm font-medium flex items-center justify-center gap-2 hover:bg-gray-50 transition"
+						>
+							<img
+								src="https://www.google.com/favicon.ico"
+								class="w-4 h-4"
+								alt="Google"
+							/>
+							Login com Google
+						</button>
+
+						<!-- Link cadastro -->
+						<p class="text-center text-sm text-gray-500">
+							Não tem uma conta?
+							<a
+								href="#"
+								class="font-semibold text-green-700 hover:underline"
+								>Cadastre-se</a
+							>
+						</p>
+					</form>
+				</div>
+			</section>
+
+			<!-- Lado direito: imagem -->
+			<section class="hidden lg:block fixed right-0 top-0 h-screen">
+				<img
+					src="./images/image_Login.png"
+					alt="Login Image"
+					class="w-full h-full object-cover"
+				/>
+			</section>
+		</main>
+	</body>
+</html>
